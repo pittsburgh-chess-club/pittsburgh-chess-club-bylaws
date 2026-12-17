@@ -35,8 +35,8 @@ geometry: margin=1.25in
 
 1. Administration of the Club and its activities shall be vested in an elected Board of Directors composed of nine (9) Club members eligible by the provisions of Article I.
 2. The Board of Directors shall elect from its membership immediately following the annual membership meeting, and at other times in the event of a vacancy, a President, Vice President, Secretary and Treasurer, who are eligible by the provisions of Article I and who shall perform the duties ordinarily incident to their respective offices.  The President shall serve as Chairman of the Board and Chief Executive Officer of the Club.
-3. As an essential factor in maintaining its nonprofit status, it is the policy of the Club to prevent conflicts of interest in the operation and management of its activities and programs.
-4. On all matters in which a board member or his/her family have a financial interest the affected board member shall abstain from voting.
+3. Article VIII governs conflicts of interest.
+4. The abstention requirement in Article VIII, Section 5 applies to all Board matters.
 5. The President shall, with Board of Directors approval, appoint from the Club membership, including Directors, such other officials as are required to implement the program of the Club.  These officials include the General Manager, whose operational duties and spending authority shall be defined in the Policies and Procedures.
 6. Regular meetings of the Board of Directors shall be scheduled every month. At any such meeting, a majority of the current membership of the Board shall constitute a quorum. If there is less than quorum in attendance, then a majority of those members in attendance may vote to adjourn the meeting and reschedule (1) or (2) weeks later.
 7. Between Board meetings, the officers and General Manager may conduct Club business within the spending limits in the Policies and Procedures. The President may call a special meeting after giving prior notice to all Directors. Two-thirds of the Board constitutes a quorum. A special meeting may be held by telephone or email with the consent of all Directors wishing to attend. The Board shall promptly inform all Directors of actions taken. Those actions remain in effect unless reversed at a later regular Board meeting.
@@ -84,3 +84,5 @@ geometry: margin=1.25in
     c. Payments to the interested officer or director are reasonable and do not exceed fair market value.
     d. No interested officer or director may vote or lobby on the matter or be counted in determining the existence of a quorum at the meeting at which such transaction may be authorized.
     e. The minutes of meetings at which such votes are taken shall record such disclosure, abstention, and rationale for approval.
+4. As an essential factor in maintaining its nonprofit status, it is the policy of the Club to prevent conflicts of interest in the operation and management of its activities and programs.
+5. On all matters in which a board member or his/her family have a financial interest the affected board member shall abstain from voting.
