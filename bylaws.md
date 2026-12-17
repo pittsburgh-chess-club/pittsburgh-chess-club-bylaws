@@ -29,26 +29,7 @@ geometry: margin=1.25in
     f. **Electronic Voting.** If the Club uses electronic voting, Voting Members shall vote electronically unless they request a paper ballot in accordance with the Policies and Procedures.
 6. **Membership Data.** The Club shall maintain accurate, current membership records and a Privacy Policy. Club Officers shall control access to the records and ensure their privacy and availability. The Policies and Procedures shall specify record contents and update deadlines.
 7. **Membership Notifications.** The Club shall notify enfranchised members of membership acceptance or renewal, approaching expiration and expiration. The Policies and Procedures shall specify how and when notices are sent.
-8. **Membership Reporting.**
-    a. The status of Club Memberships shall be reported at every Board of Directors meeting. Specifically, the status shall include at minimum:
-        i. Count of active members, categorized by membership type
-        ii. Count of new/renewed memberships in last 30-days
-        iii. Count of memberships that expired in the last 30 days
-        iv. Count of memberships expiring in the next 30 days
-    b. Club Officers shall have capabilities of generating the following reports on demand:
-        i. All membership details
-        ii. Membership mailing addresses
-        iii. Names of current members
-        iv. Names of current members with payment issues
-        v. Names and expiration dates of lapsed memberships
-        vi. Transaction history for each member, including:
-            1. Date(s) when a member's application was received
-            2. Date(s) when a member's application was accepted
-            3. Date(s) when En Passants were sent to the member
-            4. Date(s) when acceptance notifications were sent to the member
-            5. Date(s) when 30-day expiration warning notifications were sent to the member
-            6. Date(s) when expiration notifications were sent to the member
-            7. Last date of any notification sent to the member
+8. **Membership Reporting.** The Board shall receive a membership report at each Board meeting. The Policies and Procedures shall specify report contents and additional reports available on request.
 
 # Article II. Administration
 
