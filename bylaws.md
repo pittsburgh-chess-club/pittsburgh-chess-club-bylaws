@@ -72,16 +72,7 @@ geometry: margin=1.25in
 
 # Article VII. En Passant
 
-1. The Club shall publish a magazine, newsletter, or journal by the name of "En Passant" with a frequency no less than (4) times total within the calendar year. The En Passant shall:
-    a. Be managed by the Board of Directors, an elected Managing Editor, and/or a committee
-    b. Have regular reviews by the Board of Directors, a Managing Editor, and/or a committee.
-    c. Have it's status reported at every Board of Directors meeting. Specifically, the status shall include at minimum:
-        i. Number of pages in draft
-        ii. Number of articles in draft
-        iii. Number of authors with submitted articles
-        iv. Presentation of a draft copy
-        v. Identification of any obstacles which could prevent timely publication
-    d. The Minutes shall reflect all status to record progress and any obstacles
+1. The Club shall publish "En Passant" as a magazine, newsletter or journal. The Policies and Procedures shall specify publication frequency, editorial oversight and reporting to the Board.
 
 # Article VIII. Conflicts of Interest
 
