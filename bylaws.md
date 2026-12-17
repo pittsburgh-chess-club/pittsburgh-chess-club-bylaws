@@ -28,12 +28,7 @@ geometry: margin=1.25in
     e. **Special Elections.** The eligibility dates for voting in an election shall be part of the call for the special election and should use cutoff dates equivalent to the above based on when the ballots are expected to be received by the voting members.
     f. **Electronic Voting.** If the Club uses electronic voting, Voting Members shall vote electronically unless they request a paper ballot in accordance with the Policies and Procedures.
 6. **Membership Data.** The Club shall maintain accurate, current membership records and a Privacy Policy. Club Officers shall control access to the records and ensure their privacy and availability. The Policies and Procedures shall specify record contents and update deadlines.
-7. **Membership Notifications.**
-    a. A Membership Notification is a message from the Board of Directors, a Membership Director, or Membership Committee to one or more enfranchised members. The message type can vary between(depending on contact details available): email, U.S. Postal mail, phone call, SMS text message, or announcement on the Club Website
-    b. Notifications shall be sent to individual enfranchised members whenever any of the following criteria is met (that applies):
-        i. New or renewing membership application has been accepted
-        ii. Membership expiration is within 30-days
-        iii. Membership expiration date has passed
+7. **Membership Notifications.** The Club shall notify enfranchised members of membership acceptance or renewal, approaching expiration and expiration. The Policies and Procedures shall specify how and when notices are sent.
 8. **Membership Reporting.**
     a. The status of Club Memberships shall be reported at every Board of Directors meeting. Specifically, the status shall include at minimum:
         i. Count of active members, categorized by membership type
