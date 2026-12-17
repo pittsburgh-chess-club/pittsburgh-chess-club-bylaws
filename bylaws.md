@@ -27,11 +27,7 @@ geometry: margin=1.25in
     d. **Membership Requirement.** To vote in a regular election, a member must qualify as a Voting Member by October 15th of the election year, be a Club member for that entire day Eastern Time, and have paid all dues in full. The Club will consider all dues postmarked October 8th as paid in full.
     e. **Special Elections.** The eligibility dates for voting in an election shall be part of the call for the special election and should use cutoff dates equivalent to the above based on when the ballots are expected to be received by the voting members.
     f. **Electronic Voting.** If the Club uses electronic voting, Voting Members shall vote electronically unless they request a paper ballot in accordance with the Policies and Procedures.
-6. **Membership Data.**
-    a. A Membership Registry (aka. Registry) shall be defined as any data source which can retain details about each Club member, including: name, contact details, membership status, membership expiration date,status of dues payment, and transactions.
-    b. New and renewing memberships shall be recorded into the Registry within at least (1) month of application acceptance.
-    c. Access to the Registry shall be controlled, it's privacy safe-guarded, and it's availability ensured by the Club Officers.
-    d. The Club shall maintain a Privacy Policy.
+6. **Membership Data.** The Club shall maintain accurate, current membership records and a Privacy Policy. Club Officers shall control access to the records and ensure their privacy and availability. The Policies and Procedures shall specify record contents and update deadlines.
 7. **Membership Notifications.**
     a. A Membership Notification is a message from the Board of Directors, a Membership Director, or Membership Committee to one or more enfranchised members. The message type can vary between(depending on contact details available): email, U.S. Postal mail, phone call, SMS text message, or announcement on the Club Website
     b. Notifications shall be sent to individual enfranchised members whenever any of the following criteria is met (that applies):
