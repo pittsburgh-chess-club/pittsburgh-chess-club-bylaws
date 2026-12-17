@@ -26,7 +26,7 @@ geometry: margin=1.25in
     c. **Membership Lapse.** Voting Member status ceases when membership lapses. Upon rejoining, a member automatically becomes a Voting Member when the requirements of subsection b are met.
     d. **Membership Requirement.** To vote in a regular election, a member must qualify as a Voting Member by October 15th of the election year, be a Club member for that entire day Eastern Time, and have paid all dues in full. The Club will consider all dues postmarked October 8th as paid in full.
     e. **Special Elections.** The eligibility dates for voting in an election shall be part of the call for the special election and should use cutoff dates equivalent to the above based on when the ballots are expected to be received by the voting members.
-    f. **Electronic Voting.** Should the PCC implement an electronic voting system as an alternative to using paper ballot or verbal vote, voting members will only be entitled to vote using the electronic voting system unless they request a paper ballot by writing to the Membership Committee prior to October 8th for a regular election or the equivalent cutoff date for a special election.
+    f. **Electronic Voting.** If the Club uses electronic voting, Voting Members shall vote electronically unless they request a paper ballot in accordance with the Policies and Procedures.
 6. **Membership Data.**
     a. A Membership Registry (aka. Registry) shall be defined as any data source which can retain details about each Club member, including: name, contact details, membership status, membership expiration date,status of dues payment, and transactions.
     b. New and renewing memberships shall be recorded into the Registry within at least (1) month of application acceptance.
